@@ -1,0 +1,59 @@
+# ============================================
+# STM32 Embedded C (.gitignore)
+# Toolchains: IAR Embedded Workbench & STM32CubeIDE
+# ============================================
+
+# Build output directories
+Debug/
+Release/
+build/
+out/
+
+# IAR Embedded Workbench artifacts & local settings
+settings/
+Backup*/
+*.dep
+*.ewt
+*.eww.bak
+*.ewp.bak
+*.ewd.bak
+*.o
+*.out
+*.sim
+*.pbi
+*.pbd
+*.xcl
+*.browse
+*.linf
+*.cout
+*.ninja_deps
+*.ninja_log
+
+# STM32CubeIDE / Eclipse / GCC artifacts
+.metadata/
+.settings/
+*.launch
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.d
+*.su
+*.cyclo
+*.obj
+*.a
+*.lo
+*.la
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
